@@ -27,5 +27,5 @@ int main() {
   cout << "Barang: " << namaBarang << endl;
   cout << "Total: Rp." << totalBayar << endl;
 
-  return 0 ;
+  return 0;
 }
