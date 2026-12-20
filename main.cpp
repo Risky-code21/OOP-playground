@@ -25,7 +25,7 @@ int main() {
   // Output dari proses memanipulasi input yang diberikan
   cout << "\n ---- Struk belanja ---- " << endl;
   cout << "Barang: " << namaBarang << endl;
-  cout << "Total: Rp." << totalBayar << endl;
+  cout << "Harga total: Rp." << totalBayar << endl;
 
   return 0;
 }
